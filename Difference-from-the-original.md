@@ -1,0 +1,15 @@
+**This fork have this extra features:**
+
+- **New RKP root key**
+
+- **RSA KeyStore attestation support**
+
+- **Language & Color Menu**
+
+- **Copy verifiedBootHash when clicking on Root of Trust item**
+
+- **Option to hide certificate info (Secret Mode)**
+
+- **Support to parse revoked certificates list from remote server**
+
+**NOTE: This fork need network permissions to check online the Revocation List, see** **[8b9d92f](https://github.com/VisionR1/KeyAttestation/commit/8b9d92f25af4d97f660dc8e46132f34b53972de5)**
