@@ -1,0 +1,14 @@
+[chiteroman](https://github.com/chiteroman)
+
+[changhuapeng ](https://github.com/changhuapeng)
+
+[VisionR1](https://github.com/VisionR1)
+
+[linuxct](https://github.com/linuxct)
+
+[TheFreeman193](https://github.com/TheFreeman193)
+
+[sethmoo](https://github.com/sethmoo)
+
+
+Also, thanks everyone who participated in the translation.
