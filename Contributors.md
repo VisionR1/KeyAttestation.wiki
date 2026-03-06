@@ -1,3 +1,5 @@
+Thanks [vvb2060](https://github.com/vvb2060) for the orginal.
+
 [chiteroman](https://github.com/chiteroman)
 
 [changhuapeng ](https://github.com/changhuapeng)
@@ -11,4 +13,4 @@
 [sethmoo](https://github.com/sethmoo)
 
 
-Also, thanks everyone who participated in the translation.
+**Also, thanks everyone who participated in the translation.**
