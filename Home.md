@@ -2,6 +2,8 @@
 
 **This fork have this extra features (Thanks [vvb2060](https://github.com/vvb2060) for the orginal):**
 
+- **Feature/dynamic CRL fetch**
+
 - **New RKP root key**
 
 - **RSA KeyStore attestation support**
