@@ -12,5 +12,6 @@ Thanks [vvb2060](https://github.com/vvb2060) for the orginal.
 
 [sethmoo](https://github.com/sethmoo)
 
+[shoey63](https://github.com/shoey63)
 
 **Also, thanks everyone who participated in the translation.**
