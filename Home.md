@@ -1,6 +1,6 @@
 **Welcome to the KeyAttestation (My fork) wiki!**
 
-**This fork have this extra features (Thanks [vvb2060](https://github.com/vvb2060) for the orginal):**
+**This fork have this extra features (Thanks [vvb2060](https://github.com/vvb2060) for the original):**
 
 - **Feature/dynamic CRL fetch**
 
