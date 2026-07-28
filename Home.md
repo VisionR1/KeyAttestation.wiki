@@ -2,6 +2,8 @@
 
 **This fork have this extra features (Thanks [vvb2060](https://github.com/vvb2060) for the original):**
 
+- **[New QoL features](https://github.com/VisionR1/KeyAttestation/commit/4571631542b0b75d6b04ac86f2b9e2c2f70d0031)**
+
 - **[Load XML file](https://github.com/VisionR1/KeyAttestation/commit/9bd086afc14a5d3c940daf3026ee41d8f68a8d1e)**
 
 - **[Feature/dynamic CRL fetch](https://github.com/VisionR1/KeyAttestation/commit/7e7a7fa75b19d67963f555d6921d014678f0d887)**
