@@ -20,4 +20,6 @@
 
 **[secp192k1](https://github.com/secp192k1)**
 
-**Also, thanks everyone who participated in the translation.**
+**[Ph1l0s64](https://github.com/Ph1l0s64)**
+
+**Thanks everyone who participated in code and translation.**
